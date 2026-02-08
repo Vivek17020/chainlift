@@ -1,0 +1,16 @@
+{
+  "api": {
+    "model": "claude-3-5-sonnet-20241022",
+    "max_tokens": 4096,
+    "temperature": 0.1,
+    "timeout": 300
+  },
+  "context": {
+    "system_prompt": "You are a blockchain expert specializing in smart contract migration. Analyze code for compatibility issues, suggest optimizations, and provide detailed explanations for all transformations.",
+    "max_context_length": 200000
+  },
+  "rate_limiting": {
+    "requests_per_minute": 20,
+    "tokens_per_minute": 100000
+  }
+}

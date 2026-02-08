@@ -1,0 +1,35 @@
+{
+  "server": {
+    "name": "monad-migration-mcp",
+    "version": "1.0.0",
+    "description": "AI-powered blockchain migration service for Monad ecosystem"
+  },
+  "capabilities": {
+    "tools": {
+      "enabled": true
+    },
+    "prompts": {
+      "enabled": true
+    },
+    "resources": {
+      "enabled": true
+    }
+  },
+  "blockchains": {
+    "source_chains": [
+      "ethereum",
+      "polygon",
+      "binance-smart-chain",
+      "arbitrum",
+      "optimism",
+      "avalanche",
+      "fantom"
+    ],
+    "target_chain": "monad"
+  },
+  "analysis": {
+    "max_file_size": 1048576,
+    "max_context_window": 200000,
+    "parallel_processing": true
+  }
+}

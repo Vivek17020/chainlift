@@ -1,0 +1,24 @@
+# Core MCP dependencies
+mcp>=1.0.0
+anthropic>=0.25.0
+
+# Blockchain and Smart Contract tools
+web3>=6.15.0
+py-solc-x>=2.0.0
+slither-analyzer>=0.10.0
+solc-select>=1.0.4
+
+# Code analysis and parsing
+pygments>=2.17.0
+tree-sitter>=0.20.0
+tree-sitter-solidity>=0.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+requests>=2.31.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
